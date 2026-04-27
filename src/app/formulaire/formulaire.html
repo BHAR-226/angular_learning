@@ -1,0 +1,14 @@
+
+<div class="formulaire">
+        <p>DigitalBoost est une agence spécialisée en communication digitale, offrant des solutions innovantes pour accompagner la croissance ds entreprises.</p>
+        <br>
+        <p *ngIf="sent" >Mr {{nom}} votre formulaire a été soumis</p>
+        <form (ngSubmit)="envoie ()">
+            <input [(ngModel)]="nom" required name="nom" type="text" placeholder="nom">
+            <br>
+            <input [(ngModel)]="email" required name="mail" type="email" placeholder="email">
+            <br>
+            <textarea [(ngModel)]="message" id="message" placeholder="message"></textarea>            <br>
+            <input id="submit"  type="submit" value="Envoyer" [ngStyle]="{'color': sent ? 'green' : 'black'}">
+        </form>
+    </div>

@@ -1,0 +1,18 @@
+/* Head */
+.head {
+    background-color:rgb(99, 160, 160);
+    text-align: center;
+    color: white;
+    align-content: center;
+}
+.head button, head h2, head p{
+    margin: 10px;
+}
+.head button{
+    color:rgb(22, 148, 148) ;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    width: 100px;
+    height: 40px;
+}

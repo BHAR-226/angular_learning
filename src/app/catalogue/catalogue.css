@@ -1,0 +1,28 @@
+/* la vitrine*/
+.cataloge {
+    margin: 10px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+.carte{
+    border-radius: 5px;
+    background-color: whitesmoke;
+    overflow: hidden;
+}
+.carte img {
+    width: 100%;
+    overflow: 5%;
+}
+.carte:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+@media screen and (max-width : 600px) {
+    .cataloge {
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    }
+}

@@ -1,0 +1,20 @@
+/*formulaire */
+
+.formulaire input, .formulaire textarea{
+    width: 100%;
+    margin: 5px;
+}
+#submit{
+    padding: 10px;
+    border: 1px ;
+    border-radius: 7px;
+    background-color:rgb(147, 144, 141);
+    margin: 10px;
+
+}
+#submit:hover{
+    background-color: beige;
+}
+#message{
+    height: 40px;
+}
